@@ -1,42 +1,8 @@
-# Archipiélago Vivo — Inscripción
+# Archipiélago Vivo — Inscripción (dirección antigua)
 
-Página pública de inscripción de **Archipiélago Vivo**.
+`https://inscripcion.archipielagovivo.org` lleva a la inscripción de la web
+principal, `https://archipielagovivo.org/inscripcion/`. Este repositorio solo
+mantiene vivos los enlaces y códigos QR ya repartidos: no hay que archivarlo ni
+quitarle el dominio.
 
-Este repositorio contiene la página web utilizada para facilitar la incorporación de personas, proyectos, iniciativas y entidades al mapa vivo de Canarias.
-
-## Dirección
-
-La página estará disponible en:
-
-**https://inscripcion.archipielagovivo.org**
-
-## Formulario
-
-La inscripción se gestiona mediante Google Forms:
-
-https://forms.gle/5ynUxUWBNJy5okgF9
-
-La página del repositorio actúa como interfaz pública de acceso al formulario, manteniendo una dirección propia de Archipiélago Vivo.
-
-## Objetivo
-
-Crear un punto de entrada sencillo y reconocible para que cualquier persona o proyecto pueda solicitar su incorporación al mapa de Archipiélago Vivo.
-
-La página debe:
-
-- Presentar brevemente el propósito de la inscripción.
-- Facilitar el acceso al formulario.
-- Mantener la identidad visual de Archipiélago Vivo.
-- Ser accesible desde dispositivos móviles.
-- Utilizar el dominio `inscripcion.archipielagovivo.org`.
-- Mantener una estructura sencilla y fácil de actualizar.
-
-## Arquitectura
-
-```text
-inscripcion.archipielagovivo.org
-│
-├── Página de inscripción
-│
-└── Google Forms
-    └── Registro de personas, proyectos e iniciativas
+El formulario está en el repositorio `archipielagovivo-app`, carpeta `inscripcion/`.
